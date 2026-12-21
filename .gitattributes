@@ -1,0 +1,2 @@
+# 保留已簽署擴充套件送審的逐位元組內容，包含混合換行與檔尾空行。
+BaseFirefox/firefox-extension/* -text whitespace=cr-at-eol,-blank-at-eof

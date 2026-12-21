@@ -1,0 +1,16 @@
+[package]
+name = "have-i-been-pwned"
+version = "0.4.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+serde_json = "1"
+basekeepass = { path = "../../baseKeepass" }
+reqwest = { version = "0.13", default-features = false, features = ["native-tls-no-alpn"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "net"] }
+sha1 = "0.11"
+zeroize = "1.9"

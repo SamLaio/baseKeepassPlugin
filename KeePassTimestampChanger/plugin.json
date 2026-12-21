@@ -1,0 +1,9 @@
+{
+  "name": "KeePassTimestampChanger",
+  "menus": [
+    { "location": "entry", "label": "調整項目時間" }
+  ],
+  "description": "調整項目的建立、最後修改或最後存取時間，可統一套用或逐筆指定。限可寫入的資料庫，不會修改歷程版本。",
+  "usage": "分享時間後以本機時區輸入 YYYY-MM-DD HH:MM:SS，或按「現在」。單筆按「套用時間」後回主畫面儲存。批次請先預覽並核對 UTC 時間，再確認寫入。",
+  "permissions": "單筆只分享三項時間，批次另分享標題，不含帳密。批次確認後立即寫入本機或 WebDAV 資料庫。時區無法判定時不會套用。"
+}

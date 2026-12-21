@@ -1,0 +1,11 @@
+{
+  "name": "KeeAgent",
+  "menus": [
+    { "location": "tools", "label": "管理 OpenSSH 金鑰檔與代理" },
+    { "location": "entry", "label": "管理 OpenSSH 金鑰檔與代理" },
+    { "location": "group", "label": "管理 OpenSSH 金鑰檔與代理" }
+  ],
+  "description": "使用 Windows OpenSSH 代理程式查詢公鑰與指紋、比對 .pub 檔、限時加入金鑰或移除代理中的身分。需先啟動代理程式，不支援 Pageant 或資料庫附件。",
+  "usage": "按「管理已載入公鑰」查詢，移除前請核對指紋。新增時選取本機金鑰檔，設定有效秒數及是否每次使用都要確認，再按「確認加入」。",
+  "permissions": "不需分享資料庫項目。系統的 ssh-add.exe 會讀取所選金鑰。移除身分會影響共用代理的程式。停用外掛或鎖定資料庫不會撤回已加入的金鑰。複製的公鑰會留在剪貼簿。"
+}

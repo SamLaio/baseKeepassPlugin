@@ -1,0 +1,10 @@
+{
+  "name": "SimpleSelectionExport",
+  "menus": [
+    { "location": "entry", "label": "匯出選取項目為 TXT 或 CSV" },
+    { "location": "export", "label": "匯出選取項目為 TXT 或 CSV" }
+  ],
+  "description": "依清單順序將單筆草稿或多筆已儲存項目匯出為 UTF-8 TXT 或 CSV，保留原始欄位值，不展開欄位參照或預留位置。",
+  "usage": "分享目前項目，或先以群組、搜尋篩選後勾選多筆並分享。展開「核對匯出順序」，再按「匯出明文 TXT」或「匯出明文 CSV」，指定新檔名。",
+  "permissions": "會讀取並以明文寫出標題、帳號、密碼、網址和備註。單筆包含未儲存內容。請存放在安全位置，以純文字編輯器查看，避免試算表將欄位當成公式執行。"
+}

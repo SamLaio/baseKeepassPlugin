@@ -1,0 +1,11 @@
+{
+  "name": "YetAnotherFaviconDownloader",
+  "menus": [
+    { "location": "entry", "label": "下載或重設網站圖示" },
+    { "location": "group", "label": "下載或重設網站圖示" },
+    { "location": "tools", "label": "下載或重設網站圖示" }
+  ],
+  "description": "從原網站、DuckDuckGo、Google 或 Yandex 取得網站圖示，預覽後可另存 PNG，批次可套用或重設。限標準 HTTPS 連接埠及公開 IPv4，每次最多 32 個不同網域。",
+  "usage": "分享含網址的項目，選擇來源和大小，核對網域後確認連線。批次預覽後勾選圖示，由主程式再次確認才會寫入可寫資料庫。",
+  "permissions": "單筆分享包含草稿五欄及密碼，批次只提供標題與網址。網站或第三方可見 IP 與網域，請求不含原網址路徑或帳密。以標題代替空白網址時，請先排除內部網域。"
+}

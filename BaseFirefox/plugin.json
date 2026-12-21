@@ -1,0 +1,10 @@
+{
+  "name": "BaseFirefox",
+  "menus": [
+    { "location": "tools", "label": "管理 BaseFirefox 瀏覽器連線" },
+    { "location": "group", "label": "設為瀏覽器根群組…" }
+  ],
+  "description": "在 Firefox 的 HTTPS 網站查詢及填入登入資料、產生密碼或要求新增及更新帳密。只與本機的 baseKeepass 通訊。",
+  "usage": "請先執行 FirefoxBridge 內的 Register.ps1，並安裝 Firefox 擴充套件「baseKeepass 連線助手」0.1.5。解鎖資料庫後，可在群組上按右鍵，選擇「設為瀏覽器根群組…」以限制查詢範圍。啟用此外掛後，在 HTTPS 網站點選 Firefox 工具列的鎖頭即可查詢。本站只有一筆時自動填入，多筆或原庫設定 NeverAutoFill 時請點選帳號。輸入標題、帳號或網址主機可跨站搜尋，核對網站後填入一次。",
+  "permissions": "Firefox 擴充套件要求存取所有 HTTP 與 HTTPS 網站，只在 HTTPS 網站使用。展開時查本站，手動輸入時可跨站讀取標題、帳號及網站摘要，確認後才取得該筆密碼。啟用後無須逐站核准。停用、鎖定或切換資料庫即撤銷讀取授權。產生密碼、啟用寫入後的新增與更新仍須逐次核准。"
+}

@@ -1,0 +1,7 @@
+/target/
+*.kdbx
+*.kdbx.lock
+.env
+.env.*
+*.key
+*.keyx

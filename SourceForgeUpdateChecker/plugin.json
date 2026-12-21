@@ -1,0 +1,9 @@
+{
+  "name": "SourceForgeUpdateChecker",
+  "menus": [
+    { "location": "tools", "label": "檢查 SourceForge 版本" }
+  ],
+  "description": "從 SourceForge 預設下載檔名或原版網址規則判讀版本，與已安裝的數字版號比較。無法判定測試版或不同平台的發布次序，不會下載或安裝更新。",
+  "usage": "輸入二至四段數字的已安裝版本。填寫專案代號後按「傳送代號至 SourceForge 查最新版本」，或輸入發行檔名按「離線判讀檔名」。",
+  "permissions": "不需分享資料庫項目。線上查詢會透過 HTTPS 傳送專案代號，SourceForge 可見 IP 和代號。只讀取回應中的下載位置，不跟隨轉址。離線判讀不連網。"
+}

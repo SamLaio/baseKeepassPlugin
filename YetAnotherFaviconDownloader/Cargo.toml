@@ -1,0 +1,16 @@
+[package]
+name = "yet-another-favicon-downloader"
+version = "0.4.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[dependencies]
+basekeepass = { path = "../../baseKeepass" }
+reqwest = { version = "0.13", default-features = false, features = ["native-tls-no-alpn"] }
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "net"] }
+image = { version = "0.25", default-features = false, features = ["ico", "png"] }
+rfd = "0.18"
+tempfile = "3"

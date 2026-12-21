@@ -1,0 +1,11 @@
+{
+  "name": "KeePassUrlConverter",
+  "bundled": false,
+  "optional": true,
+  "menus": [
+    { "location": "tools", "label": "轉換 KeePassRPC 額外網址…" }
+  ],
+  "description": "將 KeePassRPC 一般額外網址逐筆複製到獨立自訂欄位，另存加密副本。保留原始 JSON、設定及既有欄位。",
+  "usage": "開啟可寫入的資料庫，完成編輯後按「預覽額外網址轉換」。核對項目與新增欄位，按「另存加密副本…」並選擇新的 KDBX 檔名。請用原主密碼及金鑰檔解鎖副本。完成後可移除此外掛。",
+  "permissions": "外掛只接收預覽統計數量。主程式在本機處理已開啟的資料庫，不傳出帳密、金鑰或網址，不寫回原庫。"
+}
